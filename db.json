@@ -1,0 +1,341 @@
+{
+  "users": [
+    {
+      "id": "user-admin-growin",
+      "name": "ADMIN GROWIN",
+      "nis": "GROWINMENANG",
+      "role": "admin",
+      "password": "GROWINMENANG",
+      "kelas": "ADMINISTRATOR",
+      "kelompok": "SISTEM"
+    },
+    {
+      "id": "user-guru-1",
+      "name": "EVITA MUTMAINAH",
+      "nis": "EVITA123",
+      "role": "guru",
+      "password": "EVITA123",
+      "kelas": "-",
+      "kelompok": "-"
+    },
+    {
+      "id": "user-guru-2",
+      "name": "WAHYU WIDIASTUTI",
+      "nis": "WAHYU123",
+      "role": "guru",
+      "password": "WAHYU123",
+      "kelas": "-",
+      "kelompok": "-"
+    },
+    {
+      "id": "user-guru-3",
+      "name": "LANTIP WICAKSANA",
+      "nis": "LANTIP123",
+      "role": "guru",
+      "password": "LANTIP123",
+      "kelas": "-",
+      "kelompok": "-"
+    },
+    {
+      "id": "user-siswa-1",
+      "name": "ACYUTA LINTAR BIMA ADIWANGSA",
+      "nis": "21114",
+      "role": "siswa",
+      "password": "21114",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-2",
+      "name": "AGILZA FEBRIANO PUTRA PRATAMA",
+      "nis": "21120",
+      "role": "siswa",
+      "password": "21120",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-3",
+      "name": "AHMAD ADITYA ZULFIKAR",
+      "nis": "21121",
+      "role": "siswa",
+      "password": "21121",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-4",
+      "name": "ANDINI SOFFIANA ALKUBARO",
+      "nis": "21141",
+      "role": "siswa",
+      "password": "21141",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-5",
+      "name": "BIANKA AISHA LORA",
+      "nis": "21174",
+      "role": "siswa",
+      "password": "21174",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-6",
+      "name": "CARISSA GONAYASA",
+      "nis": "21179",
+      "role": "siswa",
+      "password": "21179",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-7",
+      "name": "DENIZ ARFAN SATYA RIZQI",
+      "nis": "21198",
+      "role": "siswa",
+      "password": "21198",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-8",
+      "name": "DIVA ZAKKYA AZ-ZAHRA",
+      "nis": "21207",
+      "role": "siswa",
+      "password": "21207",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-9",
+      "name": "DWI SATRIA ADINATA",
+      "nis": "21211",
+      "role": "siswa",
+      "password": "21211",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-10",
+      "name": "FACHRY AHMAD RAMADHAN",
+      "nis": "21222",
+      "role": "siswa",
+      "password": "21222",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-11",
+      "name": "FRANSISCA VALENTRIA PRASETYA",
+      "nis": "21246",
+      "role": "siswa",
+      "password": "21246",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-12",
+      "name": "FRISTA ANGGUN USNA SAFROMI",
+      "nis": "21247",
+      "role": "siswa",
+      "password": "21247",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-13",
+      "name": "JOSHUA HANS ARONGGEAR",
+      "nis": "21455",
+      "role": "siswa",
+      "password": "21455",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-14",
+      "name": "LAZARUS AQIL IRDAHFY",
+      "nis": "21296",
+      "role": "siswa",
+      "password": "21296",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-15",
+      "name": "MUHAMAD ASWIN EKA PAKSI",
+      "nis": "21324",
+      "role": "siswa",
+      "password": "21324",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-16",
+      "name": "MUHAMMAD IMAM ANNAFARI YUSUF",
+      "nis": "21336",
+      "role": "siswa",
+      "password": "21336",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-17",
+      "name": "MUHAMMAD YUSRIL MUSTHOFA",
+      "nis": "21344",
+      "role": "siswa",
+      "password": "21344",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-18",
+      "name": "NAURA SAYIDATI KAMILAH",
+      "nis": "21361",
+      "role": "siswa",
+      "password": "21361",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-19",
+      "name": "NOVIANTI SHINTA OLIVIA",
+      "nis": "21370",
+      "role": "siswa",
+      "password": "21370",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-20",
+      "name": "PREVINA PUTRI IMANDA",
+      "nis": "21379",
+      "role": "siswa",
+      "password": "21379",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-21",
+      "name": "PUTRA ARDANI",
+      "nis": "21380",
+      "role": "siswa",
+      "password": "21380",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-22",
+      "name": "PUTRI BULAN MAHARANI",
+      "nis": "21381",
+      "role": "siswa",
+      "password": "21381",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-23",
+      "name": "RAIHAN RADHITYA LASTHARI",
+      "nis": "21391",
+      "role": "siswa",
+      "password": "21391",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-24",
+      "name": "RAMANDHIKA PUTRA DERIANSYAH",
+      "nis": "21396",
+      "role": "siswa",
+      "password": "21396",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-25",
+      "name": "REGAN ALANA RAHIM",
+      "nis": "21399",
+      "role": "siswa",
+      "password": "21399",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-26",
+      "name": "REHAN EGA MAULANA",
+      "nis": "21401",
+      "role": "siswa",
+      "password": "21401",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-27",
+      "name": "RENDRA DWI MAHARDIKA",
+      "nis": "21402",
+      "role": "siswa",
+      "password": "21402",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-28",
+      "name": "REZA ARDIANSYAH",
+      "nis": "21404",
+      "role": "siswa",
+      "password": "21404",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-29",
+      "name": "SESILIA GOBAY",
+      "nis": "21456",
+      "role": "siswa",
+      "password": "21456",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-30",
+      "name": "SILVA MARETA ARIANI",
+      "nis": "21413",
+      "role": "siswa",
+      "password": "21413",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-31",
+      "name": "TALITHA TSABITAHLANO",
+      "nis": "21824",
+      "role": "siswa",
+      "password": "21824",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-32",
+      "name": "VALESKA NIDYA QUANEISHA",
+      "nis": "21428",
+      "role": "siswa",
+      "password": "21428",
+      "kelas": "XII-A",
+      "kelompok": ""
+    },
+    {
+      "id": "user-siswa-33",
+      "name": "WISNU DWI SATYAYUDHA",
+      "nis": "21434",
+      "role": "siswa",
+      "password": "21434",
+      "kelas": "XII-A",
+      "kelompok": ""
+    }
+  ],
+  "activities": [],
+  "validations": [],
+  "reflections": [],
+  "teacherEvaluations": []
+}
