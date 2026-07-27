@@ -1610,7 +1610,7 @@ export default function App() {
             <div className="bg-slate-50 p-4 rounded-2xl border border-slate-200 flex flex-col gap-2.5 text-left">
               <div className="flex items-center gap-2.5 min-w-0">
                 <div className="w-9 h-9 rounded-xl bg-[#DBEAFE] text-[#1E3A8A] flex items-center justify-center font-extrabold text-sm uppercase shrink-0">
-                  { {user?.name?.charAt(0) || 'U'}}
+                  {currentUser.name.charAt(0)}
                 </div>
                 <div className="leading-tight min-w-0 flex-grow">
                   <p className="text-xs font-bold text-slate-800 truncate" title={currentUser.name}>{currentUser.name}</p>

@@ -184,7 +184,7 @@ function decodeToken(token: string): any | null {
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = process.env.PORT ? Number(process.env.PORT) : 3000;
 
   // Run initial load and database migrations
   loadDatabase();
